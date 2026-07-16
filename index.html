@@ -3,12 +3,19 @@
         <link rel="stylesheet" href="index.css">
     </head>
     <body>
-        <h1>Generate a <span>random password</span></h1>
-        <p>Never use an insecure password again</p>
-        <button>Generate passwords</button>
+        <div>
+            <h1>Generate a 
+            <br> 
+            <span>random password</span>
+            </h1>
+            <p>Never use an insecure password again.</p>
+            <button onclick="generatePassword()">Generate passwords</button>
+        </div>
         <hr>
-        <p id="passwords">asf1343wfwd</p>
-        <p id="passwords">sdasfae1231</p>
+        <div id="passwords">
+            <p id="password1-el" class="pass" onclick="copiarPassword(this)"></p>
+            <p id="password2-el" class="pass" onclick="copiarPassword(this)"></p>
+        </div>
         <script src="index.js"></script>
     </body>
 </html>
