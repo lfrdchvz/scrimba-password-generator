@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+    max-width: 550px;
+    max-height: 550px;
+    font-family: Karla, sans-serif;
+    padding: 115px 52px;
+    font-style: extra-bold;
+}
+
+h1{
+    color: white;
+    font-size: 40px;
+
+    span{
+        color: #10B981;
+    }
+}
+
+p {
+    color: #D5D4D8;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+button {
+    font-size: 24px;
+    padding: 9px 16px;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    background-color: #10B981;
+    margin-top: 40px;
+}
+
+hr {
+    color: #2F3E53;
+    width: 446px;
+    margin: 35px 0;
+    border: 1px solid #2F3E53;
+}
+
+#passwords {
+    display: flex;
+    gap: 24px;
+}
+
+.pass {
+    background-color: #273549;
+    color: #55F991;
+    border-radius: 6px;
+    padding: 10px 30px;
+    font-size: 16px;
+    min-width: 150px;
+    max-width: 150px;
+    min-height: 18px;
+    max-height: 18px;
+    text-align: center;
+
+    
+}
